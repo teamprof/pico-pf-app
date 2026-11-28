@@ -1,0 +1,9 @@
+[submodule "src/lib/FreeRTOS-Kernel"]
+	path = src/lib/FreeRTOS-Kernel
+	url = https://github.com/raspberrypi/FreeRTOS-Kernel.git
+[submodule "src/lib/arduprof"]
+	path = src/lib/arduprof
+	url = https://github.com/teamprof/arduprof.git
+[submodule "src/lib/pico-ssd1306"]
+	path = src/lib/pico-ssd1306
+	url = https://github.com/teamprof/pico-ssd1306.git

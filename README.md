@@ -1,4 +1,4 @@
-## Pico/Pico2 profiler app running on FreeRTOS SMP
+## Displaying Raspberry Pi Pico / Pico 2 Dual-Core Load on an I2C SSD1306 OLED (FreeRTOS SMP)
 
 During Pi Pico/Pico2 SoC development, running your application alongside a profiler offers invaluable insights into code efficiency and execution bottlenecks on physical hardware. By pinpointing resource-heavy tasks and excessive processing loops early, you can optimize your code to eliminate CPU overloading and maintain smooth system performance.
 
@@ -10,9 +10,9 @@ To monitor these metrics in real time without relying on a serial console, you c
 
 
 ---
-## supported Hardware (Pi Pico/Pico2)
+## Hardware components
 The following boards are supported by this project:
-- [Raspberry Pi Pico](https://www.raspberrypi.com/documentation/microcontrollers/raspberry-pi-pico.html)
+- [Raspberry Pi Pico](https://bit.ly/4zLrTQk)
 - [W5100S-EVB-Pico](https://www.wiznet.io/product-item/w5100s-evb-pico/)
 - [WizFi360-EVB-Pico](https://www.wiznet.io/product-item/wizfi360-evb-pico/)
 - [Raspberry Pi Pico2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/)

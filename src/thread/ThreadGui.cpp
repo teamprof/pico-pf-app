@@ -26,7 +26,7 @@
 #include "../AppVersion.h"
 #include "../pins.h"
 #include "../util/os.h"
-#include "../util/chip_info.h"
+// #include "../util/chip_info.h"
 
 
 // Core library and optional renderer modules

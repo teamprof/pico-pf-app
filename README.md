@@ -15,10 +15,10 @@ The following boards are supported by this project:
 - [Raspberry Pi Pico](https://bit.ly/4zLrTQk)
 - [W5100S-EVB-Pico](https://www.wiznet.io/product-item/w5100s-evb-pico/)
 - [WizFi360-EVB-Pico](https://www.wiznet.io/product-item/wizfi360-evb-pico/)
-- [Raspberry Pi Pico2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/)
+- [Raspberry Pi Pico2](https://teamprof.s.gy/jTlDQW)
 
-- [0.91" I2C OLED](https://www.waveshare.com/wiki/0.91inch_OLED_Module)
-- [(optional) USB-to-UART adapter](https://www.waveshare.com/product/accessories/adapters-cables-antennas/usb/usb-to-4-pin-wire.htm)
+- [0.91" I2C OLED](https://teamprof.s.gy/SBdXcS)
+- [(optional) USB-to-UART adapter](https://teamprof.s.gy/WG2hHo)
 
 
 ## Pin assignment

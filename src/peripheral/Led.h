@@ -20,10 +20,6 @@
 #pragma once
 #include "../ArduProfApp.h"
 
-// #if defined ARDUPROF_PICO_C
-// #include <hardware/gpio.h>
-// #endif
-
 class Led : public Gpio
 {
 public:

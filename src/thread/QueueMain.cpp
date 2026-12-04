@@ -22,7 +22,7 @@
 #include "../AppDef.h"
 #include "../AppContext.h"
 #include "../util/os.h"
-#include "../util/chip_info.h"
+// #include "../util/chip_info.h"
 
 
 #if defined ARDUINO 
@@ -191,7 +191,7 @@ void CLASSNAME::setup(void)
 
     ThreadBase::setup();
 
-    chip::printInfo();
+    // chip::printInfo();
 
     _timer1Hz.start();
     // _timer1Hz.stop();

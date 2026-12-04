@@ -19,9 +19,23 @@
  */
 #pragma once
 
+///////////////////////////////////////////////////////////////////////////////
 #if defined ARDUINO
 
-#elif defined ARDUPROF_PICO_C
+
+///////////////////////////////////////////////////////////////////////////////
+#elif defined(ESP_PLATFORM)
+#include "esp_log.h"
+
+#define APP_LOGE ESP_LOGE
+#define APP_LOGW ESP_LOGW
+#define APP_LOGI ESP_LOGI
+#define APP_LOGD ESP_LOGD
+#define APP_LOGV ESP_LOGV
+
+///////////////////////////////////////////////////////////////////////////////
+#elif defined(PICO_RP2040) || defined(PICO_RP2350)
+// #elif defined ARDUPROF_PICO_C
 
 #include <stdio.h>
 #include "pico/stdlib.h"
@@ -87,15 +101,7 @@
 #else
 #define APP_LOGV(tag, format, ...)
 #endif
-
-#elif defined ESP_PLATFORM
-#include "esp_log.h"
-
-#define APP_LOGE ESP_LOGE
-#define APP_LOGW ESP_LOGW
-#define APP_LOGI ESP_LOGI
-#define APP_LOGD ESP_LOGD
-#define APP_LOGV ESP_LOGV
+///////////////////////////////////////////////////////////////////////////////
 
 #endif
 
